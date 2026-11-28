@@ -35,7 +35,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Typecheck
-        bun run Typecheck
+        run: bun run Typecheck
 
       - name: build
         run: bun run build

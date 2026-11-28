@@ -41,7 +41,7 @@ jobs:
         run: bun run build
 
       - name: Start Bun
-      - run: bun start
+        run: bun start
 
       - name: Upload build
         uses: actions/upload-pages-artifact@v3

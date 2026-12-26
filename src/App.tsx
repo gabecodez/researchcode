@@ -3,7 +3,6 @@ import {
   CardContent,
   CardDescription,
   CardHeader,
-  CardTitle,
 } from "@/components/ui/card";
 import { APITester } from "./APITester";
 import "./index.css";
@@ -23,7 +22,7 @@ export function App() {
       </div>
       <Card>
         <CardHeader className="gap-4">
-          <CardTitle className="text-3xl font-bold">Open Source Agentic AI for all.</CardTitle>
+          <h1 className="text-3xl leading-none font-bold">Open Source Agentic AI for all.</h1>
           <CardDescription>
             Learn how ResearchCode is lowering technical barriers to agentic AI
           </CardDescription>

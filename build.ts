@@ -1,5 +1,5 @@
 import tailwind from "bun-plugin-tailwind";
-import { rm } from "node:fs/promises";
+import { cp, rm } from "node:fs/promises";
 import path from "node:path";
 
 const outdir = path.join(process.cwd(), "dist");
@@ -18,6 +18,9 @@ const result = await Bun.build({
     "process.env.NODE_ENV": JSON.stringify("production"),
   },
 });
+
+if (!result.success) throw new AggregateError(result.logs);
+await cp("public", outdir, { recursive: true });
 
 for (const output of result.outputs) {
   console.log(

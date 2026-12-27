@@ -30,6 +30,7 @@ export function App() {
         <CardContent>
         </CardContent>
       </Card>
+      <footer className="site-credit"><a className="gabe-credit" href="https://gabecodez.dev/"><img src="/gabecodez.png" width="24" height="24" alt="" />Made by @gabecodez</a></footer>
     </div>
   );
 }
